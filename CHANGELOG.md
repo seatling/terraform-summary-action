@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.1](https://github.com/seatling/terraform-summary-action/compare/terraform-summary-action-v1.2.0...terraform-summary-action-v1.2.1) (2026-12-11)
+
+
+### Miscellaneous Chores
+
+* **docs:** add correct path to action ([74aad7d](https://github.com/seatling/terraform-summary-action/commit/74aad7d93ae011d14d04e552a4ad58cfa7f4d1d4))
+
 ## [1.2.0](https://github.com/seatling/terraform-summary-action/compare/terraform-summary-action-v1.1.0...terraform-summary-action-v1.2.0) (2026-12-11)
 
 
