@@ -60,7 +60,7 @@ A high-performance GitHub Action that generates a rich, structured [Job Summary]
     terraform show -json tfplan.binary > tfplan.json
 
 - name: Generate Job Summary
-  uses: sgametrio/terraform-summary-action@main
+  uses: seatling/terraform-summary-action@v1.2.0
   with:
     plan-file: tfplan.json
     # Optional header title
