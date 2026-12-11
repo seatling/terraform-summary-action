@@ -1,4 +1,4 @@
-name: "Terraform Plan Summary"
+name: "Terraform Summary"
 description: 'Creates a Job summary from a "terraform show -json" plan file'
 author: seatling
 branding:
